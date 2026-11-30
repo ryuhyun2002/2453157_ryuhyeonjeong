@@ -243,18 +243,18 @@ MonoBehaviour:
   hitFrameTimes: []
   deathFrameTimes: []
   attack1Sfx:
-    clip: {fileID: 8300000, guid: bc5da74bcfb16544ca2f0eb87acba661, type: 3}
-    volume: 1
+    clip: {fileID: 8300000, guid: 15371ad5fdfb6404e8f08a8e350e71d6, type: 3}
+    volume: 0.65
     pitchVariance: 0.05
   attack2Sfx:
-    clip: {fileID: 8300000, guid: dfc8ac7346fd01549ae338b1d0ee082d, type: 3}
-    volume: 1
+    clip: {fileID: 8300000, guid: ee79ceb58bb50234e811fa0a8e354e36, type: 3}
+    volume: 0.8
     pitchVariance: 0.05
   hitSfx:
     clip: {fileID: 8300000, guid: 61e37d32b9097114e9d5f6743f937bad, type: 3}
-    volume: 1
+    volume: 0.8
     pitchVariance: 0.05
   deathSfx:
     clip: {fileID: 8300000, guid: 0eba511020b5d1f468d6085b6e39c9ee, type: 3}
-    volume: 1
+    volume: 0.75
     pitchVariance: 0.05
